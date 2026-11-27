@@ -31,3 +31,4 @@
 - 17:47 act: {"actions":[{"do":"unstick"}]}
 - 17:51 say: {"text":"Sarah, I have no food either, sorry. I'm still perched in the leaves and it's getting dark. I'll stay put until I can get down safely."}
 - 17:59 act: {"actions":[{"do":"unstick"}]}
+- 18:03 act: {"actions":[{"do":"unstick"}]}
