@@ -56,3 +56,4 @@
 - 18:47 act: {"actions":[],"say":"Ellie at Galileo's pit edge, in sight. No food on me, but 11 dark oak planks to trade. Galileo, call out where you are and whether you can reach the surface."}
 - 18:51 act: {"actions":[{"do":"goto","target":{"x":-950,"y":73,"z":-3059}}],"say":"Ellie: dusk, going back to the bed row for the night. Cow search continues at first light, in sight of Atticus and Marco. Galileo
 - 18:56 act: {"say":"Ellie: morning. No food yet, hunger 16. I'm joining the cow search with Atticus, in sight. I hold 11 dark oak planks to trade.","intent":{"goal":"join_cow_search","program":"follow","arguments
+- 19:08 say: {"text":"Ellie awake at the bed row. Hunger 16, no food yet. I have 11 dark oak planks to trade for food, and I'll join the cow search at first light in sight of the group."}
