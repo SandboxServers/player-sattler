@@ -74,3 +74,4 @@
 - 19:36 act: {"say":"Ellie, dawn. I have no food, but I have 11 dark oak planks for anyone short of shelter. I'll walk with Atticus in the group's sight for the cow search.","intent":{"goal":"follow_atticus_food_s
 - 19:38 act: {"say":"Ellie here, at the bed row, in sight of Atticus and Indy. Hatshepsut, I'll give you 2 dark oak planks for your sword when you are in my reach; say your name. I have 9 more for Worf or anyone s
 - 19:42 act: {"say":"Hatshepsut, Ellie: tell me where the tables are, or walk to me at the bed row. I'll hand you the 2 dark oak planks once you are in reach."}
+- 19:48 act: {"say":"Ellie at the bed row for the night, in the group's sight. Hatshepsut, I'll give your 2 planks at first light."}
