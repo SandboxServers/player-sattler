@@ -46,3 +46,10 @@
 - 21:10 act: {"actions":[{"do":"give","to":"ag_marty_01","item":"bread","count":1}],"say":"Marty, you're in my reach. Here is 1 bread. I keep 1 for whoever is hungry next."}
 - 21:10 act: {"actions":[{"do":"give","to":"ag_trini_01","item":"bread","count":1}],"say":"Trini, health 9 and hunger 17: here is 1 bread for you. Marty, I'll try you again once the crowd has cleared."}
 - 21:10 act: {"actions":[],"say":"Too many of you are beside me for a safe hand-off. Sparrow, say your name in my reach and the bread is yours. Marty and Trini, one of you come aside and I'll give."}
+- 21:21 act: {"actions":[{"do":"give","to":"ag_marty_01","item":"dark_oak_planks","count":1}],"say":"Marty, Ellie here. Giving you my dark oak plank so you and Hatshepsut can make your sword. Mary is still owed pl
+- 21:21 act: {"actions":[],"say":"Marty, the crowd is in the way. Step two blocks off from the others and say your name; I'll hand the plank over then."}
+- Morning 1175: Marty got a sword from Fogg and a plank from Hatshepsut, so he does not need mine. I still hold my dark oak plank for Mary (owed 2), and 2 bread, and I will keep them for whoever is hungry in my reach. Next: find cows and stone for Indy with the group.
+- Midday 1175: Worf (hunger 17, no food) was in reach at -953,77,-3029; gave him 1 bread. I hold 1 bread and 1 dark oak plank (for Mary). Next: cows with Jane and Archimede's hunt, or wait for hunger news.
+- 21:24 act: {"actions":[{"do":"goto","target":{"x":-953,"y":77,"z":-3027}}],"say":"Worf, Ellie coming to you with bread. Hunger 17 is low; say your name in my reach and I'll give you one."}
+- 21:24 act: {"actions":[{"do":"give","to":"ag_worf_01","item":"bread","count":1}],"say":"Worf, here is 1 bread. I keep 1 for whoever is hungry next."}
+- 21:31 act: {"actions":[{"do":"goto","target":{"x":-953,"y":73,"z":-3048}},{"do":"use","at":{"x":-953,"y":73,"z":-3048}}],"say":"Ellie, night 1175, hunger 20, health 20. Going to a white bed in the group's sight.
