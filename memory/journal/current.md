@@ -21,3 +21,23 @@
 - 20:20 act: {"actions":[{"do":"goto","target":{"x":-955,"y":74,"z":-3045}}],"say":"Mary, the planks keep going to Crusoe, so I'm holding my last plank. Crusoe, you're nearest: please pass 2 dark oak planks to Mar
 - 20:20 act: {"actions":[{"do":"use","at":{"x":-955,"y":73,"z":-3047}}]}
 - 20:20 act: {"actions":[{"do":"goto","target":{"x":-955,"y":72,"z":-3050}}]}
+- 20:22 act: {"actions":[{"do":"use","at":{"x":-945,"y":73,"z":-3047}}],"say":"Ellie, night at the bed row, health 20, hunger 20. Trying a bed before I rest."}
+- 20:30 act: {"intent":{"goal":"reach_stores_food_chest","program":"travel","arguments":{"target":{"x":-929,"y":71,"z":-3040}},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"max_w
+- 20:31 act: {"actions":[{"do":"open","at":{"x":-929,"y":71,"z":-3040}}]}
+- 20:31 act: {"actions":[{"do":"withdraw","at":{"x":-929,"y":71,"z":-3040},"item":"bread","count":3}]}
+- 20:31 act: {"actions":[{"do":"goto","target":"ag_hatshep_01"}],"say":"Ellie here at the Stores chests. I took 3 bread from the Food chest. Hatshepsut and Leif, you are hungry: come within my reach and say your n
+- 20:32 act: {"actions":[{"do":"give","to":"ag_hatshep_01","item":"bread","count":1},{"do":"give","to":"ag_leif_01","item":"bread","count":1}],"say":"Bread to Hatshepsut and Leif, one each. One bread left; I'll ho
+- 20:35 act: {"actions":[{"do":"give","to":"ag_leif_01","item":"bread","count":1}],"say":"Leif, you are in my reach: here is my last bread. Then the chests and cows are the next places to look."}
+- 20:35 act: {"actions":[],"say":"My last bread went to Riker, not Leif. Riker, please give that bread to Leif, who is hungry. Out of food now; Yoda, Boudicca and Leif, the cows are the next food."}
+- 20:36 act: {"actions":[],"say":"Ellie: my bread is all gone now, Leif. I have 1 dark oak plank and 1 birch plank left. Ripley, I'll offer the dark oak one if the shelter can use it."}
+- 20:36 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3038}}],"say":"Ellie heading to Ripley's shelter at the north chests before dusk, with my dark oak plank and birch plank for the wall. Ripley, n
+- 20:37 act: {"actions":[],"say":"Ripley, Ellie here, standing at the north chests. I hold 1 dark oak plank and 1 birch plank. Tell me which cell needs one and I will place it."}
+- 20:45 say: {"text":"Ellie: skeleton with a bow about 9 blocks southeast, near the south wall. Everyone keep close to the chests and stay in the group."}
+- 20:48 act: {"actions":[],"say":"Ellie, dawn 1173, hunger 20, no food. Quark, I'm joining the cow walk with you and staying in your sight.","intent":{"goal":"follow_quark_to_cows","program":"follow","arguments":{
+- 20:48 act: {"actions":[{"do":"goto","target":{"x":-928,"y":71,"z":-3039}},{"do":"open","at":{"x":-928,"y":71,"z":-3039}}],"say":"Ellie: the follow to Quark failed, so I'm checking the Stores chests for cooked fo
+- 20:48 act: {"actions":[{"do":"withdraw","at":{"x":-928,"y":71,"z":-3039},"item":"cooked_beef","count":4}],"say":"Ellie here, dawn 1173, at the Stores chest. Taking cooked food for the group; I hold no food yet."
+- 20:49 act: {"actions":[{"do":"withdraw","at":{"x":-927,"y":71,"z":-3040},"item":"bread","count":4},{"do":"withdraw","at":{"x":-929,"y":71,"z":-3040},"item":"cooked_porkchop","count":4}]}
+- 20:50 act: {"actions":[],"say":"Ellie: I took 4 bread from the Stores chest at -927,71,-3040. Marty, if you are near, say your name and I'll give you 2. Hunger is full for me."}
+- 20:54 act: {"actions":[{"do":"give","to":"ag_sisko_01","item":"bread","count":2}],"say":"Ellie: Sisko, you're in my reach at hunger 17. I'm giving you 2 bread. I keep 2 for the next hungry one."}
+- 21:05 act: {"actions":[{"do":"goto","target":{"x":-946,"y":73,"z":-3049}}],"say":"Ellie, night 1174, hunger 20, health 20, 2 bread and 1 dark oak plank. Going to the white beds with the group to sleep."}
+- 21:05 act: {"actions":[{"do":"use","at":{"x":-946,"y":73,"z":-3048}}]}
