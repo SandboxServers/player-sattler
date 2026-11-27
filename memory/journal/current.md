@@ -75,3 +75,5 @@
 - 19:38 act: {"say":"Ellie here, at the bed row, in sight of Atticus and Indy. Hatshepsut, I'll give you 2 dark oak planks for your sword when you are in my reach; say your name. I have 9 more for Worf or anyone s
 - 19:42 act: {"say":"Hatshepsut, Ellie: tell me where the tables are, or walk to me at the bed row. I'll hand you the 2 dark oak planks once you are in reach."}
 - 19:48 act: {"say":"Ellie at the bed row for the night, in the group's sight. Hatshepsut, I'll give your 2 planks at first light."}
+- 19:50 act: {"say":"Ellie here, morning. Hatshepsut, I still owe you 2 dark oak planks for your sword; say your name when you are in my reach. I have no food, so I'll join the food search in the group's sight.","
+- 19:58 act: {"say":"Ellie: dusk. Going to the bed row for the night, in the group's sight. Hatshepsut, I'll give your 2 planks at first light.","actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3060}}]}
