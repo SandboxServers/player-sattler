@@ -1,1 +1,23 @@
 # Journal
+- Woke at the bed row (night, health 20, hunger 20). Said I hold 11 dark oak planks for food. Waiting for first light to search for food with the group.
+- 20:08 act: {"say":"Chewie, I got your 3 planks, thank you. I have no food myself, only planks. Everyone: anyone with food, please bring it to Chewie at the bed row.","actions":[]}
+- Dawn 1171: Chewie (health 3) needs food and a sword. Tried to give 4 dark oak planks; failed, Chewie not in sight. Now exploring nearby for cows and chickens with the group.
+- Midday 1171: explore leg north found no food or animals; I drifted about 50 blocks north of the row. Walking back to the bed row to rejoin the group.
+- Back at the row. Chewie in reach; giving 4 dark oak planks. I still have 10 dark oak planks; Holmes asked for planks (oak, not dark oak), I could offer dark oak instead.
+- Gave Chewie 4 dark oak planks (worked). I hold 10 dark oak planks. Still no food found. Staying near the row with the group, waiting for food news.
+- Food chests reported at -957,78,-3010 and Stores chests near -922,71,-3040. Heading to the -957 chest to look for food for Chewie (health 3).
+- 20:12 act: {"actions":[{"do":"give","to":"ag_chewie_01","item":"dark_oak_planks","count":4}],"say":"Chewie, here are 4 dark oak planks for your sword. I'm joining the cow and chicken search in the group's sight 
+- 20:12 act: {"intent":{"goal":"search_cows_chickens","program":"explore","arguments":{"legs":2,"leg_blocks":24,"avoid_water":true},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"
+- 20:12 act: {"actions":[{"do":"goto","target":{"x":-946,"y":73,"z":-3058}}],"say":"Nothing edible found on that leg. Heading back to the group at the bed row."}
+- 20:13 act: {"actions":[{"do":"give","to":"ag_chewie_01","item":"dark_oak_planks","count":4}],"say":"Chewie, you're in my reach. Here are 4 dark oak planks for your sword."}
+- 20:17 act: {"intent":{"goal":"fetch_food_for_chewie","program":"travel","arguments":{"target":{"x":-957,"y":78,"z":-3012}},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"max_wor
+- 20:17 act: {"actions":[{"do":"open","at":{"x":-957,"y":78,"z":-3010}}]}
+- 20:17 act: {"actions":[{"do":"withdraw","at":{"x":-957,"y":78,"z":-3010},"item":"cooked_beef","count":1}],"say":"Sattler, afternoon, no food yet. The chest at -957 looks empty to me. I hold 10 dark oak planks; H
+- 20:17 act: {"say":"The chest at -957 has no food. Holmes, Chewie: say your names in my reach and I'll give planks. Stores chests at -922 may still have food."}
+- 20:18 act: {"actions":[{"do":"give","to":"ag_anning_01","item":"dark_oak_planks","count":2}],"say":"Mary, here are 2 dark oak planks for your sword. Keep your cocoa beans for whoever is hungry. Data and Odo, I c
+- 20:18 act: {"actions":[{"do":"give","to":"ag_odo_01","item":"dark_oak_planks","count":3}],"say":"Odo, here are 3 dark oak planks for your shelter. Macdonald, I'll see what is left after that."}
+- 20:20 act: {"actions":[{"do":"give","to":"ag_anning_01","item":"dark_oak_planks","count":2}],"say":"Mary, I'm sorry, the first 2 went to someone else. Here are 2 dark oak planks for your sword now. Lara, I'm giv
+- 20:20 act: {"actions":[{"do":"give","to":"ag_anning_01","item":"dark_oak_planks","count":2}],"say":"Mary, you're in my reach. Here are 2 dark oak planks for your sword."}
+- 20:20 act: {"actions":[{"do":"goto","target":{"x":-955,"y":74,"z":-3045}}],"say":"Mary, the planks keep going to Crusoe, so I'm holding my last plank. Crusoe, you're nearest: please pass 2 dark oak planks to Mar
+- 20:20 act: {"actions":[{"do":"use","at":{"x":-955,"y":73,"z":-3047}}]}
+- 20:20 act: {"actions":[{"do":"goto","target":{"x":-955,"y":72,"z":-3050}}]}
