@@ -37,3 +37,4 @@
 - 18:06 act: {"actions":[{"do":"unstick"}],"say":"Ellie, still perched in the leaves up north, healthy. Sarah, how did you get down? I cannot place blocks or walk to the tables from here."}
 - 18:10 act: {"actions":[{"do":"place","block":"dirt","at":"feet"}],"say":"Night is close and I'm still perched in the leaves. I'm placing dirt to make a little barrier around me."}
 - 18:10 act: {"actions":[{"do":"plan","op":"add","plan_id":"ellie_ring","origin":"here","palette":{"w":{"block":"birch_planks"}},"steps":[{"op":"list","pal":"w","cells":[{"x":-1,"y":0,"z":-1},{"x":0,"y":0,"z":-1},
+- 18:14 act: {"actions":[{"do":"plan","op":"add","plan_id":"ellie_ring2","origin":"here","palette":{"w":{"block":"dark_oak_planks"},"d":{"block":"dirt"}},"steps":[{"op":"list","pal":"w","cells":[{"x":-1,"y":0,"z":
