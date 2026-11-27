@@ -1,1 +1,13 @@
 # Journal
+- 17:13 say: {"text":"Ellie here, just woken, empty-handed. Night is coming on, so I'll stay near the tables with the group until first light."}
+- 17:19 act: {"intent":{"goal":"gather_logs_and_saplings","program":"gather","arguments":{"block":"oak_log","count":8},"wake_on":["goal_completed"],"limits":{"max_world_ticks":2400,"max_block_operations":64}}}
+- 17:19 act: {"intent":{"goal":"gather_birch_logs","program":"gather","arguments":{"block":"birch_log","count":8},"wake_on":["goal_completed"],"limits":{"max_world_ticks":2400,"max_block_operations":64}}}
+- 17:19 act: {"intent":{"goal":"gather_jungle_logs","program":"gather","arguments":{"block":"jungle_log","count":8},"wake_on":["goal_completed"],"limits":{"max_world_ticks":2400,"max_block_operations":64}}}
+- 17:20 act: {"intent":{"goal":"explore_for_trees","program":"explore","arguments":{"legs":3,"leg_blocks":24,"avoid_water":true},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"max
+- 17:20 act: {"intent":{"goal":"gather_dark_oak_log","program":"gather","arguments":{"block":"dark_oak_log","count":8},"wake_on":["goal_completed"],"limits":{"max_world_ticks":2400,"max_block_operations":64}}}
+- 17:22 act: {"actions":[{"do":"craft","item":"dark_oak_planks","count":32}],"intent":{"goal":"build_dark_oak_shelter","program":"build","arguments":{"blueprint":"shelter","block":"dark_oak_planks"},"wake_on":["go
+- 17:23 act: {"intent":{"goal":"finish_shelter","program":"build","arguments":{"blueprint":"shelter","block":"dark_oak_planks"},"wake_on":["goal_completed","precondition_failed","unexpected_damage"],"limits":{"max
+- 17:23 act: {"actions":[{"do":"place","block":"dark_oak_planks","at":{"x":-951,"y":72,"z":-3083}}]}
+- 17:23 act: {"intent":{"goal":"finish_shelter","program":"build","arguments":{"blueprint":"shelter","block":"dark_oak_planks"},"wake_on":["goal_completed","precondition_failed","unexpected_damage"],"limits":{"max
+- 17:24 act: {"actions":[{"do":"unstick"}],"say":"I'm boxed in by my own planks in a pit. Trying to get out."}
+- 17:24 act: {"actions":[{"do":"craft","item":"crafting_table","count":1},{"do":"place","block":"crafting_table","at":"feet"}]}
