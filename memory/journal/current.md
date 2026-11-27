@@ -32,3 +32,8 @@
 - 17:51 say: {"text":"Sarah, I have no food either, sorry. I'm still perched in the leaves and it's getting dark. I'll stay put until I can get down safely."}
 - 17:59 act: {"actions":[{"do":"unstick"}]}
 - 18:03 act: {"actions":[{"do":"unstick"}]}
+- 18:05 act: {"actions":[{"do":"unstick"}],"say":"Ellie here, still perched in the dark oak leaves, healthy and fed. Trying to get down to the ground now.","intent":{"goal":"get_down_from_leaves","program":"travel
+- 18:05 act: {"actions":[{"do":"break","at":{"x":-949,"y":78,"z":-3131}},{"do":"break","at":{"x":-949,"y":77,"z":-3131}}],"say":"Clearing the leaves under me to make a way down, carefully."}
+- 18:06 act: {"actions":[{"do":"unstick"}],"say":"Ellie, still perched in the leaves up north, healthy. Sarah, how did you get down? I cannot place blocks or walk to the tables from here."}
+- 18:10 act: {"actions":[{"do":"place","block":"dirt","at":"feet"}],"say":"Night is close and I'm still perched in the leaves. I'm placing dirt to make a little barrier around me."}
+- 18:10 act: {"actions":[{"do":"plan","op":"add","plan_id":"ellie_ring","origin":"here","palette":{"w":{"block":"birch_planks"}},"steps":[{"op":"list","pal":"w","cells":[{"x":-1,"y":0,"z":-1},{"x":0,"y":0,"z":-1},
