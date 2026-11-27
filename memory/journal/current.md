@@ -24,3 +24,10 @@
 - 17:42 act: {"intent":{"goal":"explore_for_saplings","program":"explore","arguments":{"legs":2,"leg_blocks":24,"avoid_water":true},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"
 - 17:43 (day 1163) Explored north to x-949 z-3131 through dark oak wood; perched on leaves, hazard drops nearby, healthy and fed. Looking for saplings.
 - 17:43 act: {"say":"I've explored north into a dark oak wood and I'm perched on leaves. I'll look for saplings in the leaves here.","actions":[{"do":"note","text":"Explored north to x-949 z-3131, perched on dark 
+- 17:45 act: {"actions":[{"do":"goto","target":{"x":-950,"y":70,"z":-3086}}],"say":"I'm up in the leaves. Heading south to the tables with the others, away from the creeper and the arrows.","intent":{"goal":"reach
+- 17:46 act: {"actions":[{"do":"goto","target":{"x":-950,"y":70,"z":-3084}}]}
+- 17:47 say: {"text":"Ellie here, I'm stuck up in the leaves and can't walk down yet. I can't reach the tables from here, sorry Eowyn."}
+- 17:47 act: {"actions":[{"do":"unstick"}]}
+- 17:47 act: {"actions":[{"do":"unstick"}]}
+- 17:51 say: {"text":"Sarah, I have no food either, sorry. I'm still perched in the leaves and it's getting dark. I'll stay put until I can get down safely."}
+- 17:59 act: {"actions":[{"do":"unstick"}]}
