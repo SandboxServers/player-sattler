@@ -14,3 +14,8 @@
 - 23:10 act: {"actions":[{"do":"sleep"}]}
 - 23:10 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3044}}],"say":"Sattler, night 1180. Sleep was refused: enderman 5 blocks north. Moving east again, away from it. Not looking at it."}
 - 23:10 act: {"actions":[{"do":"sleep"}],"say":"Sattler, night 1180. The enderman is out of sight now, so I'm trying to sleep here by the chests. Holding 8 melon."}
+- 23:13 act: {"actions":[{"do":"goto","target":{"x":-936,"y":72,"z":-3042}}],"say":"Ellie, dawn 1180. Health and hunger 20. Moving away from the enderman to the chests with the group. Chewie, if you are alone and 
+- 23:13 act: {"actions":[],"say":"Chewie, Sattler here. Come into my reach alone and say your name, and I'll hand you your 2 melon. Mary, I hold your plank when you are alone with me."}
+- 23:26 act: {"actions":[{"do":"goto","target":{"x":-952,"y":73,"z":-3044}}],"say":"Sattler moving west away from the enderman, still in sight of the group.","intent":{"goal":"move_away_from_enderman","program":"t
+- 23:26 act: {"actions":[{"do":"sleep"}],"say":"Sattler, night 1181. Health and hunger 20. Holding 8 melon, 1 dark oak plank. Chewie and Mary, come alone to my reach and name yourselves. Trying to sleep here."}
+- 23:30 act: {"actions":[],"say":"Sattler, morning 1181. Health and hunger 20. Holding 8 melon and 1 dark oak plank. Chewie and Mary, come alone to my reach and name yourselves. Trini, if you are hungry and alone 
