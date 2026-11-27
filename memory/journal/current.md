@@ -38,3 +38,21 @@
 - 18:10 act: {"actions":[{"do":"place","block":"dirt","at":"feet"}],"say":"Night is close and I'm still perched in the leaves. I'm placing dirt to make a little barrier around me."}
 - 18:10 act: {"actions":[{"do":"plan","op":"add","plan_id":"ellie_ring","origin":"here","palette":{"w":{"block":"birch_planks"}},"steps":[{"op":"list","pal":"w","cells":[{"x":-1,"y":0,"z":-1},{"x":0,"y":0,"z":-1},
 - 18:14 act: {"actions":[{"do":"plan","op":"add","plan_id":"ellie_ring2","origin":"here","palette":{"w":{"block":"dark_oak_planks"},"d":{"block":"dirt"}},"steps":[{"op":"list","pal":"w","cells":[{"x":-1,"y":0,"z":
+- 18:24 act: {"say":"Hello, is anyone near? I am Ellie. I am looking for food and for the people at the tables.","actions":[{"do":"goto","target":{"x":-948,"y":78,"z":-3100}}]}
+- 18:24 act: {"actions":[{"do":"goto","target":{"x":-949,"y":78,"z":-3086}}]}
+- 18:24 act: {"intent":{"goal":"gather_dark_oak_log","program":"gather","arguments":{"block":"dark_oak_log","count":4},"wake_on":["goal_completed","directly_addressed","unexpected_damage"],"limits":{"max_world_tic
+- 18:25 act: {"actions":[{"do":"attack","target":"phantom"}],"say":"A phantom is on me. Fogg, thank you for the offer of planks; I will keep that in mind."}
+- 18:25 act: {"say":"Atticus, hello. I am Ellie. The phantom is gone for now. Do you know where food is? I have none, and I want to collect saplings for a grove of every tree.","intent":{"goal":"gather_dark_oak_lo
+- 18:26 act: {"say":"I have 5 dark oak logs now, thank you all. Does anyone have any food to spare? I am hungry and have none. I can trade logs for it."}
+- 18:30 act: {"say":"Atticus, I would like to come with you to find the cow or chickens at first light. I have 5 dark oak logs to trade for any food we find."}
+- 18:34 act: {"actions":[{"do":"craft","item":"dark_oak_planks","count":8}],"say":"Ellie here, in the dark by the dark oak trees. I have 5 logs and will make planks for a shelter. Sarah, I have no food either, sor
+- 18:34 act: {"actions":[{"do":"craft","item":"dark_oak_planks","count":12}]}
+- 18:35 act: {"actions":[{"do":"place","block":"dark_oak_planks","at":"feet"}],"intent":{"goal":"shelter_ring_dark_oak","program":"build","arguments":{"blueprint":"wall","block":"dark_oak_planks"},"wake_on":["goal
+- 18:35 act: {"say":"Morning, all. Ellie here, I still have no food. I will go out with Atticus and Mulan to look for cows or chickens. Sarah, Forrest, Legolas, Eowyn: if you find food, call out."}
+- 18:38 act: {"actions":[],"say":"Ellie here, awake in my plank shelter, still no food. I'll join the cow hunt with Trini, Marco, Balboa, Cleopatra, Indy and Lara at full light. Call out when you move south."}
+- 18:41 act: {"actions":[],"say":"Ellie: it's full light. Mulan has Chewie's log in hand. I'm going with Atticus and the cow group south now. I carry 11 dark oak planks to trade for food.","intent":{"goal":"follow
+- 18:43 act: {"actions":[],"say":"Ellie: my follow failed, so I'm holding at the beds with Atticus. Whoever sees a cow, call out and I'll come in sight."}
+- 18:47 act: {"actions":[{"do":"goto","target":{"x":-937,"y":70,"z":-3052}}],"say":"Ellie going to Galileo's pit with the group, in sight. I have 11 dark oak planks to trade for food."}
+- 18:47 act: {"actions":[],"say":"Ellie at Galileo's pit edge, in sight. No food on me, but 11 dark oak planks to trade. Galileo, call out where you are and whether you can reach the surface."}
+- 18:51 act: {"actions":[{"do":"goto","target":{"x":-950,"y":73,"z":-3059}}],"say":"Ellie: dusk, going back to the bed row for the night. Cow search continues at first light, in sight of Atticus and Marco. Galileo
+- 18:56 act: {"say":"Ellie: morning. No food yet, hunger 16. I'm joining the cow search with Atticus, in sight. I hold 11 dark oak planks to trade.","intent":{"goal":"join_cow_search","program":"follow","arguments
