@@ -57,3 +57,20 @@
 - 18:51 act: {"actions":[{"do":"goto","target":{"x":-950,"y":73,"z":-3059}}],"say":"Ellie: dusk, going back to the bed row for the night. Cow search continues at first light, in sight of Atticus and Marco. Galileo
 - 18:56 act: {"say":"Ellie: morning. No food yet, hunger 16. I'm joining the cow search with Atticus, in sight. I hold 11 dark oak planks to trade.","intent":{"goal":"join_cow_search","program":"follow","arguments
 - 19:08 say: {"text":"Ellie awake at the bed row. Hunger 16, no food yet. I have 11 dark oak planks to trade for food, and I'll join the cow search at first light in sight of the group."}
+- 19:14 act: {"say":"Ellie here, awake and hungry. I'm joining the cow search in sight of the group. I'll trade planks for any food found.","intent":{"goal":"stay_with_cow_search","program":"follow","arguments":{"
+- 19:16 act: {"say":"Ellie: my follow ran out of time, so I'm going to walk one short leg south to look for cows, then come back to the group.","intent":{"goal":"short_cow_scout","program":"explore","arguments":{"
+- 19:17 act: {"actions":[{"do":"unstick"}],"say":"Ellie: I'm perched in the dark oak leaves again, no cow seen. Getting down, then back to the bed row to rejoin the group.","intent":{"goal":"return_to_bed_row","pr
+- 19:17 act: {"say":"Ellie back at the bed row with the group. Still no food, hunger 16. I'll stay here in sight and trade my planks for any cow or chicken found."}
+- 19:22 act: {"say":"Ellie: good idea to check the Stores hall chests. Atticus, I'll follow you there. If there is any food in the chests, I'd gladly take a share.","intent":{"goal":"follow_to_stores_hall","progra
+- 19:23 act: {"say":"Lara, thank you. Ellie here, hungry at 16. I'm coming to you at the east chest now. I have 11 dark oak planks to give back for the bread.","actions":[{"do":"goto","target":"ag_lara_01"}]}
+- 19:23 act: {"say":"Ellie: Lara is out of my sight, so I'm walking to the east chest at -929, 71, -3040 myself.","actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3040}}]}
+- 19:23 act: {"actions":[{"do":"note","text":"At the east chests with Lara, Indy and others. Hunger 16, no food yet. Lara has the 4 bread. Asking for a share and offering planks."}],"say":"Ellie here, hunger 16, n
+- 19:23 act: {"actions":[{"do":"open","at":{"x":-929,"y":71,"z":-3040}}]}
+- 19:23 act: {"actions":[{"do":"eat"}],"say":"Thank you, Lara. I have two bread and I'll eat one now. Marco and Amelia first, as you said."}
+- 19:24 act: {"actions":[{"do":"give","to":"ag_marcopolo_01","item":"bread","count":1},{"do":"note","text":"Lara gave me 2 bread at the east chest; I ate one (hunger 16 to 20). Giving my last bread to Marco, who w
+- 19:28 act: {"actions":[{"do":"goto","target":{"x":-946,"y":73,"z":-3050}}],"say":"Ellie, night, walking to the bed row to stay in the group's sight. I have no food to spare; I gave my last bread to Marco."}
+- 19:28 act: {"actions":[{"do":"sleep"}]}
+- 19:32 act: {"say":"Ellie here, awake at the bed row, health and hunger full. I have no food, but 11 dark oak planks for anyone sheltering. I'll join the food search at first light.","intent":{"goal":"rest_until_
+- 19:36 act: {"say":"Ellie, dawn. I have no food, but I have 11 dark oak planks for anyone short of shelter. I'll walk with Atticus in the group's sight for the cow search.","intent":{"goal":"follow_atticus_food_s
+- 19:38 act: {"say":"Ellie here, at the bed row, in sight of Atticus and Indy. Hatshepsut, I'll give you 2 dark oak planks for your sword when you are in my reach; say your name. I have 9 more for Worf or anyone s
+- 19:42 act: {"say":"Hatshepsut, Ellie: tell me where the tables are, or walk to me at the bed row. I'll hand you the 2 dark oak planks once you are in reach."}
