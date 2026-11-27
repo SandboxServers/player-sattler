@@ -11,3 +11,12 @@
 - 17:23 act: {"intent":{"goal":"finish_shelter","program":"build","arguments":{"blueprint":"shelter","block":"dark_oak_planks"},"wake_on":["goal_completed","precondition_failed","unexpected_damage"],"limits":{"max
 - 17:24 act: {"actions":[{"do":"unstick"}],"say":"I'm boxed in by my own planks in a pit. Trying to get out."}
 - 17:24 act: {"actions":[{"do":"craft","item":"crafting_table","count":1},{"do":"place","block":"crafting_table","at":"feet"}]}
+- 17:30 act: {"actions":[{"do":"unstick"}],"say":"Ellie here, dusk, in a pit by the crafting table. Getting out before night."}
+- 17:30 act: {"intent":{"goal":"shelter_for_night","program":"build","arguments":{"blueprint":"wall","block":"dark_oak_planks"},"wake_on":["goal_completed","precondition_failed","unexpected_damage","directly_addre
+- 17:30 say: {"text":"Ellie, out of the pit and at the west tables. I have 6 planks left and will close my wall before full dark."}
+- 17:31 say: {"text":"Hello Legolas, Ellie here. My wall is half up by the west tables, not closed yet. I have 6 planks; if you bring planks I can help close it, and we can share it."}
+- 17:33 say: {"text":"Thank you Adam, I have the birch planks. Legolas, come on in; we'll close the gaps together."}
+- 17:34 act: {"actions":[{"do":"plan","op":"add","plan_id":"ellie_hut","origin":"here","palette":{"wall":{"block":"dark_oak_planks"}},"steps":[{"op":"hollow_box","pal":"wall","from":{"x":-1,"y":0,"z":-1},"to":{"x"
+- 17:34 act: {"actions":[{"do":"plan","op":"add","plan_id":"ellie_roof","origin":"here","palette":{"roof":{"block":"birch_planks"}},"steps":[{"op":"box","pal":"roof","from":{"x":-1,"y":2,"z":-1},"to":{"x":1,"y":2,
+- 17:34 act: {"actions":[{"do":"place","block":"dark_oak_planks","at":{"x":-949,"y":72,"z":-3085}},{"do":"place","block":"dark_oak_planks","at":{"x":-948,"y":72,"z":-3085}},{"do":"place","block":"dark_oak_planks",
+- 17:38 say: {"text":"Ellie: it's light now. Thanks Legolas and Adam. I'm keeping my walls as they are and will rebuild the rest by daylight."}
