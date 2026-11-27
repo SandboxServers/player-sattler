@@ -1,8 +1,8 @@
-# Handoff, day 1174, night
+# Handoff, day 1176, night
 
-- At the bed row, about -949,73,-3047. Not enclosed, in the group's sight. Health 20, hunger 20.
-- Pack: 2 bread, 1 dark oak plank, 1 birch plank, 1 dark oak log, wooden sword (nearly broken).
-- Trini (health 9) has been fed carrots by Fogg and Indy, and I gave her 1 bread. Sparrow still needs to say her name in my reach to get bread. Marty is fed.
-- Owed: Mary 2 dark oak planks (not yet settled). Ripley's wall still has no cell named for me.
+- At the bed row, about -945,73,-3047, in the group's sight. Health 20, hunger 20. Not enclosed.
+- Pack: 1 dark oak plank (owed to Mary, 2 total owed), 1 dark oak log, 1 birch plank, wooden sword (nearly broken).
+- No food. The Stores chest had no porkchop left at morning.
+- Food sightings so far: Trini has melon, Spock has melon, Zack has potato and carrots, Watney gave porkchop to Knope.
 - Give only when one person is alone in reach.
-- Next morning: find cows and chickens with the group; take bread to whoever names a need.
+- Next morning: find cows and chickens with the group (Magellan is looking west near the cow area); hold Mary's plank until she names herself in reach.
