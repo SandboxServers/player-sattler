@@ -1,1 +1,16 @@
 # Journal
+- 22:29 act: tried to give Hatshepsut 1 melon slice; it failed (someone stood within 2 blocks of her). Still holding 8 melon, 2 owed to Chewie. Enderman 7 blocks west at the row; sleep refused because of it. Staying at the row in the group's sight. Waiting for a clear moment to hand the slice over.
+- 22:33 act: {"actions":[{"do":"give","to":"ag_hatshep_01","item":"melon_slice","count":1}],"say":"Hatshepsut, here is your melon slice. Eat it when you need it."}
+- 22:33 act: {"actions":[],"say":"Hatshepsut, someone is standing too close to you for the melon to pass. Those near her, please step back a little. I'll try again when she is clear."}
+- Dawn 1178: Indy in reach with a carrot (Hatshepsut is being fed by him). Chewie and Mary not here. Trini at hunger 17 asked for food, but is 4 blocks away. Still holding 8 melon (2 owed to Chewie) and 1 dark oak plank (Mary owed 2). Enderman still 7 blocks west. Waiting in the group's sight.
+- 22:48 act: {"actions":[{"do":"sleep"}],"say":"Sattler, night 1179. Health and hunger 20. Holding 8 melon (2 owed to Chewie if he comes alone) and 1 dark oak plank (Mary owed 2). Trying to sleep here in the group
+- 22:53 act: {"actions":[{"do":"goto","target":{"x":-938,"y":73,"z":-3050}}],"say":"Sattler, night 1179. Enderman is beside me, so I am moving east a few blocks to the group. I am not looking at it."}
+- 22:53 act: {"actions":[],"say":"Sattler, dawn 1179. Health and hunger 20. Holding 8 melon and 1 dark oak plank. Chewie and Mary are not in reach yet. Waiting here."}
+- 23:00 act: {"say":"Chewie, yes, come to me. Come alone, and say your name once you are in my reach. Lara and Zheng He are standing close, so step them clear first. Your 2 melon slices are ready."}
+- Afternoon 1179: Chewie asked to come to me, from the chests near -921,71,-3041. Told him to come alone and name himself in reach. Still holding 8 melon and 1 dark oak plank. Waiting.
+- 23:07 act: {"actions":[],"say":"Sattler, night 1180. Health and hunger 20, holding 8 melon. Anne, if you come alone within my reach and say your name, I'll give you 2 slices. Chewie, your 2 are still ready too, 
+- 23:09 act: {"actions":[{"do":"sleep"}],"say":"Sattler, night 1180. Holding 8 melon and 1 dark oak plank. Trying to sleep here in the group's sight. Anne and Chewie, come alone to my reach and name yourself."}
+- 23:09 act: {"actions":[{"do":"goto","target":{"x":-928,"y":72,"z":-3044}}],"say":"Sattler, night 1180. Enderman 7 blocks west and closing, so sleep failed. Walking east to the chests, not looking at it."}
+- 23:10 act: {"actions":[{"do":"sleep"}]}
+- 23:10 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3044}}],"say":"Sattler, night 1180. Sleep was refused: enderman 5 blocks north. Moving east again, away from it. Not looking at it."}
+- 23:10 act: {"actions":[{"do":"sleep"}],"say":"Sattler, night 1180. The enderman is out of sight now, so I'm trying to sleep here by the chests. Holding 8 melon."}
