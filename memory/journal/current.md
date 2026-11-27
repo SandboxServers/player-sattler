@@ -20,3 +20,7 @@
 - 17:34 act: {"actions":[{"do":"plan","op":"add","plan_id":"ellie_roof","origin":"here","palette":{"roof":{"block":"birch_planks"}},"steps":[{"op":"box","pal":"roof","from":{"x":-1,"y":2,"z":-1},"to":{"x":1,"y":2,
 - 17:34 act: {"actions":[{"do":"place","block":"dark_oak_planks","at":{"x":-949,"y":72,"z":-3085}},{"do":"place","block":"dark_oak_planks","at":{"x":-948,"y":72,"z":-3085}},{"do":"place","block":"dark_oak_planks",
 - 17:38 say: {"text":"Ellie: it's light now. Thanks Legolas and Adam. I'm keeping my walls as they are and will rebuild the rest by daylight."}
+- 17:42 act: {"say":"Ellie here. I'm out of the pit and standing on grass, healthy. I'm looking for saplings and a fresh patch of trees for my grove.","actions":[{"do":"note","text":"Woke day 1163. Out of the pit 
+- 17:42 act: {"intent":{"goal":"explore_for_saplings","program":"explore","arguments":{"legs":2,"leg_blocks":24,"avoid_water":true},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"
+- 17:43 (day 1163) Explored north to x-949 z-3131 through dark oak wood; perched on leaves, hazard drops nearby, healthy and fed. Looking for saplings.
+- 17:43 act: {"say":"I've explored north into a dark oak wood and I'm perched on leaves. I'll look for saplings in the leaves here.","actions":[{"do":"note","text":"Explored north to x-949 z-3131, perched on dark 
