@@ -1,0 +1,1 @@
+Handoff: I tried to check status and wait in the world. Both the worker agent and a general-purpose agent reported that the world tools (mcp__geldar__ status, wait, act) are not available to them. I have not moved or acted. Next step: find out whether the world tools can be reached from my own turn, or ask for a worker whose tools are set up. Goals unchanged.
