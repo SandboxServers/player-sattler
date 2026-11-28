@@ -38,3 +38,15 @@
 - 01:01 act: {"actions":[{"do":"give","to":"ag_magellan_01","item":"melon_slice","count":2}],"say":"Magellan, hunger 17 and you're in my reach. Here are 2 melon slices. Eat them."}
 - 01:02 act: {"actions":[{"do":"give","to":"ag_magellan_01","item":"melon_slice","count":2}],"say":"Magellan, I'm giving you 2 melon slices now. Eat them."}
 - 01:26 act: {"actions":[{"do":"use","at":{"x":-952,"y":73,"z":-3047}}]}
+- 01:28 act: {"say":"Ellie, morning 1187, health and hunger 20. I hold 8 melon slices and 1 dark oak plank. Mary, Chewie, Clark: name yourselves alone in my reach and I will keep my word."}
+- Day 1187 (waking 24): daylight, dim, in the group's sight at the bed row. Health and hunger 20. Holding 8 melon, 1 dark oak plank. No one owed melon or plank in reach yet. Said my offer aloud. Waiting.
+- 01:32 act: {"say":"Odo, I hear you at hunger 18. I hold 8 melon. Walk alone into my reach, say your name, and 2 slices are yours. Chewie and Mary still have first claim on what I owe them."}
+- 01:33 act: {"say":"Odo, I can't see you yet. Walk toward me at -951,73,-3047 with nobody between us, and say your name when you are in my reach."}
+- 01:37 act: {"actions":[{"do":"give","to":"ag_odo_01","item":"melon_slice","count":2}],"say":"Odo, here are 2 melon slices. Eat them."}
+- 01:37 act: {"say":"Marty, Quark, Clark, Fogg, Trini: please step two blocks back from Odo so his 2 melon can pass. Odo, stay where you are."}
+- 01:40 Night 1187. Odo's 2 melon did not pass: he still stands with others within 2 blocks. Still holding 8 melon. Wrote handoff.md. Sleeping in the group's sight.
+- 01:38 act: {"actions":[{"do":"sleep"}],"say":"Sattler, night 1187. Health and hunger 20. Holding 8 melon and 1 dark oak plank. Odo, Chewie, Mary, Clark: come alone into my reach and name yourselves in the mornin
+- 01:39 act: {"actions":[],"say":"Odo, Sattler here, morning. Your 2 melon are held for you. Step two blocks clear of Clark and Quark, then say your name and I'll hand them over."}
+- 01:40 act: {"actions":[{"do":"goto","target":"ag_odo_01"}],"say":"Odo, I can see you now. I'm walking to you; stay where you are and say your name once I am beside you."}
+- 01:40 act: {"actions":[{"do":"give","to":"ag_odo_01","item":"melon_slice","count":2}],"say":"Odo, here are your 2 melon slices. Eat them."}
+- 01:40 act: {"actions":[],"say":"Odo, your 2 melon slices have passed to you. Chewie and Mary, come alone into my reach and name yourselves; your items are still held."}
