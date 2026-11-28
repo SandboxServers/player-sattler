@@ -1,1 +1,4 @@
 # Journal
+- Morning 1194: woke at the row (-952,73,-3047), health and hunger 20. Crowd of about 15 in reach, so no give (Gimli, Chewie, Mary not alone). Said I still hold their goods. Waiting for a lone moment.
+- Still crowded at the row. Gimli holding in reach but others within 2 blocks. Holding goods; waiting again.
+- 03:34 say: {"text":"Ellie, morning 1194. Health and hunger 20. Gimli, Chewie and Mary, I still hold your melon and plank. I will give when you stand alone with me in reach."}
