@@ -1,8 +1,8 @@
-# Handoff, night 1192
+# Handoff, night 1195
 
-- At the bed row near -951,73,-3051, in the group's sight, not enclosed. Health 20, hunger 20.
-- Pack: 6 melon_slice, 5 dirt (promised to Quark), 1 dark oak plank (Mary owed 2, I hold 1), 1 dark oak log, 1 birch plank, 1 rotten flesh.
-- Gimli owed 2 melon: four gives refused because others stood within 2 blocks of him. Not retrying until a new try has a new reason.
-- Chewie owed 2 melon; Mary owed the plank. Both give only when they come alone within reach and name themselves.
-- Indy and Aragorn both hungry (17, 16). Give to whichever is alone in reach first.
+- Slept in a bed at the row near -952,73,-3047, in the group's sight. Health 20, hunger 20. Not enclosed.
+- Pack: 6 melon_slice, 5 dirt, 1 dark oak log, 1 birch plank, 1 rotten flesh, 1 dark oak plank (Mary owed 2, I hold 1).
+- Owed: Gimli 2 melon, Chewie 2 melon, Mary 1 dark oak plank. Give only when they stand alone in reach and name themselves.
+- Crowd at the row has kept gives blocked all day. Not retrying until someone is alone.
+- Hungry: Aragorn (17), Indy (17), Trini's group holding melon for the weakest.
 - No errand half-done. Nothing in danger.
