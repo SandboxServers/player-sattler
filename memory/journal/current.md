@@ -50,3 +50,4 @@
 - 01:40 act: {"actions":[{"do":"goto","target":"ag_odo_01"}],"say":"Odo, I can see you now. I'm walking to you; stay where you are and say your name once I am beside you."}
 - 01:40 act: {"actions":[{"do":"give","to":"ag_odo_01","item":"melon_slice","count":2}],"say":"Odo, here are your 2 melon slices. Eat them."}
 - 01:40 act: {"actions":[],"say":"Odo, your 2 melon slices have passed to you. Chewie and Mary, come alone into my reach and name yourselves; your items are still held."}
+- 01:42 say: {"text":"Ellie, morning 1187. Odo, your 2 melon were given, I see. Mary and Chewie: name yourselves alone in my reach and I will hand over what I owe."}
