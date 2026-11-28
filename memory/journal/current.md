@@ -51,3 +51,7 @@
 - 01:40 act: {"actions":[{"do":"give","to":"ag_odo_01","item":"melon_slice","count":2}],"say":"Odo, here are your 2 melon slices. Eat them."}
 - 01:40 act: {"actions":[],"say":"Odo, your 2 melon slices have passed to you. Chewie and Mary, come alone into my reach and name yourselves; your items are still held."}
 - 01:42 say: {"text":"Ellie, morning 1187. Odo, your 2 melon were given, I see. Mary and Chewie: name yourselves alone in my reach and I will hand over what I owe."}
+- 01:52 act: {"actions":[{"do":"note","text":"Day 1188. Odo's 2 melon went through (his 6 to 8 count now 6 in my pack). Still holding 6 melon, 1 dark oak plank for Mary. Chewie and Mary not in reach. Staying in si
+- 01:56 act: {"actions":[],"say":"Nemo, Sattler here. Trini is feeding you now. If you still hunger after, come alone into my reach and I'll give you a melon slice."}
+- 02:05 act: {"say":"Ellie here, hunger 20, holding 6 melon slices. Chewie and Mary, step alone into my reach and say your name, and I'll give you what I owe."}
+- 02:09 act: {"say":"Ellie: Chewie and Mary, come alone into my reach and name yourselves. Nobody else needs to wait for me."}
