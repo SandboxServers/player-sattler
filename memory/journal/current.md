@@ -19,3 +19,16 @@
 - 23:26 act: {"actions":[{"do":"goto","target":{"x":-952,"y":73,"z":-3044}}],"say":"Sattler moving west away from the enderman, still in sight of the group.","intent":{"goal":"move_away_from_enderman","program":"t
 - 23:26 act: {"actions":[{"do":"sleep"}],"say":"Sattler, night 1181. Health and hunger 20. Holding 8 melon, 1 dark oak plank. Chewie and Mary, come alone to my reach and name yourselves. Trying to sleep here."}
 - 23:30 act: {"actions":[],"say":"Sattler, morning 1181. Health and hunger 20. Holding 8 melon and 1 dark oak plank. Chewie and Mary, come alone to my reach and name yourselves. Trini, if you are hungry and alone 
+- 23:39 act: {"actions":[{"do":"note","text":"Dusk 1181. At the bed row with Clark, Zack and Trini in reach. No Chewie or Mary yet. Health 20, hunger 20. Still holding 8 melon."}]}
+- 23:43 act: {"actions":[{"do":"note","text":"Day 1181. Still at the bed row. Clark, Hatshepsut, Trini and Lara in reach; no Chewie or Mary. Nobody owed melon yet. Holding 8 melon and 1 dark oak plank."}]}
+- 23:47 act: {"actions":[{"do":"note","text":"Day 1182. Still at the bed row, health and hunger 20. Chewie and Mary have not come into reach. Indy's stone search is forming; I have no pickaxe, so I stay in sight."
+- 23:55 act: {"actions":[{"do":"sleep"}]}
+- 00:08 act: {"say":"Ellie, dusk 1183, health and hunger 20. Sleeping at the bed row in the group's sight. I hold 8 melon for Chewie and 1 plank for Mary.","actions":[{"do":"sleep"}]}
+- 00:20 act: {"actions":[{"do":"sleep"}]}
+- 00:24 act: {"actions":[{"do":"goto","target":"ag_clark_01"}],"say":"Ellie, morning 1184. Health 20, hunger 20. I hold 8 melon. Clark and Trini, say your name within my reach and I'll hand you melon. Chewie and M
+- 00:32 act: {"actions":[],"say":"Ellie, dusk 1184, health and hunger 20. Quark, I have 5 dirt for your shelter: come within my reach and say your name. Chewie and Mary, come alone to me and say your names."}
+- 00:33 act: {"actions":[{"do":"give","to":"ag_quark_01","item":"dirt","count":5}],"say":"Quark, 5 dirt given for your shelter."}
+- 00:36 act: {"actions":[{"do":"give","to":"ag_quark_01","item":"dirt","count":5}],"say":"Quark, giving you the 5 dirt for your shelter now."}
+- 00:37 act: {"actions":[],"say":"Quark, the crowd keeps blocking my give. Come with me a few blocks east, alone, and say your name; I'll hand you the 5 dirt there."}
+- 00:39 act: {"actions":[],"say":"Quark, Lara and Sisko are covering your 5 dirt, so I'm keeping mine. If you still need some later, say so and I'll give it when only you are beside me."}
+- 00:43 act: {"actions":[],"say":"Sattler here, hunger 20, holding 8 melon. Clark, if you are still at 16, walk to me alone and say your name; I'll hand you 2 melon."}
