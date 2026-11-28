@@ -32,3 +32,6 @@
 - 00:37 act: {"actions":[],"say":"Quark, the crowd keeps blocking my give. Come with me a few blocks east, alone, and say your name; I'll hand you the 5 dirt there."}
 - 00:39 act: {"actions":[],"say":"Quark, Lara and Sisko are covering your 5 dirt, so I'm keeping mine. If you still need some later, say so and I'll give it when only you are beside me."}
 - 00:43 act: {"actions":[],"say":"Sattler here, hunger 20, holding 8 melon. Clark, if you are still at 16, walk to me alone and say your name; I'll hand you 2 melon."}
+- 00:48 act: {"actions":[{"do":"note","text":"Morning, day 1185. Health and hunger 20. At the bed row, Chewie and Mary not in reach. Holding 8 melon, 5 dirt."}],"say":"Morning. Chewie and Mary, if you come alone i
+- 00:52 act: {"actions":[],"say":"I hold 8 melon. Gimli or Magellan, if you come alone within my reach and say your name, I'll hand you 2 slices. Chewie and Mary, your items are still held for you."}
+- 00:52 act: {"actions":[],"say":"Magellan, I stand at the bed row center. Walk to me; once you are in my reach and the others are clear, I'll give you 2 melon."}
