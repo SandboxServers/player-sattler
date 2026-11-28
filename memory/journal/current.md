@@ -55,3 +55,5 @@
 - 01:56 act: {"actions":[],"say":"Nemo, Sattler here. Trini is feeding you now. If you still hunger after, come alone into my reach and I'll give you a melon slice."}
 - 02:05 act: {"say":"Ellie here, hunger 20, holding 6 melon slices. Chewie and Mary, step alone into my reach and say your name, and I'll give you what I owe."}
 - 02:09 act: {"say":"Ellie: Chewie and Mary, come alone into my reach and name yourselves. Nobody else needs to wait for me."}
+- 02:18 say: {"text":"Morning. Ellie here. Mary, when you are alone in my reach, say your name and I will hand you the plank. Chewie, same for your melon."}
+- 02:43 say: {"text":"Ellie, morning 1191. I hold 6 melon slices. Aragorn, you are lowest I hear: step two blocks clear and say your name, and I will hand you one. Mary and Chewie, the same offer stands."}
