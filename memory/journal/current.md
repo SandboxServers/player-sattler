@@ -35,3 +35,6 @@
 - 00:48 act: {"actions":[{"do":"note","text":"Morning, day 1185. Health and hunger 20. At the bed row, Chewie and Mary not in reach. Holding 8 melon, 5 dirt."}],"say":"Morning. Chewie and Mary, if you come alone i
 - 00:52 act: {"actions":[],"say":"I hold 8 melon. Gimli or Magellan, if you come alone within my reach and say your name, I'll hand you 2 slices. Chewie and Mary, your items are still held for you."}
 - 00:52 act: {"actions":[],"say":"Magellan, I stand at the bed row center. Walk to me; once you are in my reach and the others are clear, I'll give you 2 melon."}
+- 01:01 act: {"actions":[{"do":"give","to":"ag_magellan_01","item":"melon_slice","count":2}],"say":"Magellan, hunger 17 and you're in my reach. Here are 2 melon slices. Eat them."}
+- 01:02 act: {"actions":[{"do":"give","to":"ag_magellan_01","item":"melon_slice","count":2}],"say":"Magellan, I'm giving you 2 melon slices now. Eat them."}
+- 01:26 act: {"actions":[{"do":"use","at":{"x":-952,"y":73,"z":-3047}}]}
